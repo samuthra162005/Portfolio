@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SAMUTHRA P - Portfolio</title>
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: url('Gemini_Generated_Image_iryj6ciryj6ciryj (1).png') ;
+      background-size: cover;
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      background: rgba(0, 0, 0, 0.6);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      backdrop-filter: blur(10px);
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      color: #ffd700;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    section {
+      padding: 4rem 2rem;
+    }
+
+    #home {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    #home .text {
+      flex: 1;
+      min-width: 280px;
+    }
+
+    #home h4 {
+      font-size: 1.2rem;
+      color: #ccc;
+    }
+
+    #home h2 {
+      font-size: 3rem;
+      margin-top: 1rem;
+      color: #fff;
+      animation: fadeInUp 2s;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    #home .visuals {
+      flex: 1;
+      min-width: 280px;
+      position: relative;
+      text-align: right;
+    }
+
+    .rocket {
+      height: 100px;
+      position: absolute;
+      right: 30px;
+      top: 30px;
+      animation: floatRocket 4s ease-in-out infinite;
+    }
+
+    @keyframes floatRocket {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-15px);
+      }
+    }
+
+    .astronaut {
+      height: 300px;
+      animation: floatAstronaut 6s infinite ease-in-out;
+      margin-top: 80px;
+    }
+
+    @keyframes floatAstronaut {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-20px);
+      }
+    }
+
+    .about {
+      padding: 4rem 2rem;
+      background: rgba(255, 255, 255, 0.05);
+      border-top: 1px solid #ffd70044;
+      border-bottom: 1px solid #ffd70044;
+      backdrop-filter: blur(8px);
+      text-align: center;
+    }
+
+    .about h2 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      color: #ffd700;
+      text-shadow: 0 0 10px #ffd700;
+    }
+
+    .about-content {
+      max-width: 800px;
+      margin: 0 auto;
+      color: #eee;
+      font-size: 1.1rem;
+      line-height: 1.8;
+      text-align: justify;
+      padding: 0 1rem;
+    }
+
+    .skills, .projects {
+      text-align: center;
+    }
+
+    .skills h2, .projects h2, .resume h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      text-shadow: 0 0 10px #ffd700;
+    }
+
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .skills-list span {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 0.6rem 1.2rem;
+      border-radius: 25px;
+      font-size: 1rem;
+      box-shadow: 0 0 10px #ffd700;
+      transition: transform 0.3s;
+    }
+
+    .skills-list span:hover {
+      transform: scale(1.1);
+    }
+
+    .project-cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      padding: 1.5rem;
+      width: 300px;
+      transition: transform 0.3s;
+      backdrop-filter: blur(10px);
+      border: 1px solid #ffd70066;
+    }
+
+    .card:hover {
+      transform: translateY(-8px) scale(1.02);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #ffd700;
+    }
+
+    .resume {
+      text-align: center;
+      margin-top: 3rem;
+    }
+
+    .resume a {
+      text-decoration: none;
+      background-color: #ffd700;
+      color: #000;
+      padding: 0.8rem 1.5rem;
+      border-radius: 25px;
+      font-weight: bold;
+      box-shadow: 0 0 15px #ffd700;
+    }
+
+    @media (max-width: 768px) {
+      #home {
+        flex-direction: column;
+        text-align: center;
+      }
+      .visuals {
+        text-align: center;
+        margin-top: 2rem;
+      }
+      .rocket {
+        position: static;
+        margin-bottom: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SAMUTHRA P</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+    </nav>
+  </header>
+
+  <section id="home">
+    <div class="text">
+      <h4>Transforming Code Into Seamless Digital Experiences<br>_________________</h4>
+      <h2>Creative Web<br>Developer</h2>
+    </div>
+    <div class="visuals">
+      <img src="rocket.png" alt="rocket" class="rocket" />
+      <img src="blackas-removebg-preview.png" alt="astronaut" class="astronaut" />
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <div class="about-content">
+      <p>
+        I am a 4th-year Computer Science student at <strong>Builders Engineering College</strong>, deeply passionate about <strong>web development</strong>, <strong>C programming</strong>, <strong>Figma design</strong>, and <strong>creative content creation</strong>. I’ve gained hands-on experience through <strong>internships</strong>, <strong>personal projects</strong>, and by managing my <strong>YouTube channel</strong> with over <strong>70K subscribers</strong>, where I create engaging movie edits and shorts.
+      </p>
+      <p>
+        My goal is to bridge creativity with technology, and I continuously strive to build visually stunning and user-friendly digital experiences. Whether it's designing in Figma, coding in React and Node.js, or storytelling through video edits — I believe in pushing creative boundaries with every project I take on.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <div class="skills-list">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>React</span>
+      <span>MongoDB</span>
+      <span>Node.js</span>
+      <span>Express</span>
+      <span>Figma</span>
+      <span>Frontend Developer</span>
+      <span>Backend Developer</span>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-cards">
+      <div class="card">
+        <h3>Expense Tracker</h3>
+        <p>Track your daily expenses with a smart visual breakdown.</p>
+      </div>
+      <div class="card">
+        <h3>To-Do List</h3>
+        <p>Stay organized with an intuitive task management app.</p>
+      </div>
+      <div class="card">
+        <h3>Guess the Name Game</h3>
+        <p>A fun JavaScript-based random name guessing game.</p>
+      </div>
+      <div class="card">
+        <h3>Rock Paper Scissors</h3>
+        <p>Classic game recreated with interactive UI and logic.</p>
+      </div>
+      <div class="card">
+        <h3>Handmade product E-Commerce website (Ongoing)</h3>
+        <p>Building a full-stack handmade product online store.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="resume" class="resume">
+    <h2>Download Resume</h2>
+    <a href="resumesamuthra.pdf" download>📄 Download My Resume</a>
+  </section>
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>AOS.init();</script>
+</body>
+</html>
